@@ -38,7 +38,7 @@ export const Route = createFileRoute("/category/$slug")({
 
 function CategoryPage() {
   const { category } = Route.useLoaderData();
-  const Icon = category.icon;
+
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-10">
@@ -55,9 +55,10 @@ function CategoryPage() {
       </nav>
 
       <header className="mt-6 flex items-center gap-4">
-        <div className="grid h-16 w-16 shrink-0 place-items-center rounded-2xl bg-gradient-primary text-primary-foreground shadow-glow">
-          <Icon className="h-8 w-8" />
+        <div className="grid h-16 w-16 shrink-0 place-items-center rounded-2xl bg-accent/40 p-2 shadow-glow">
+          <img src={category.image} alt={category.name} width={512} height={512} className="h-full w-full object-contain" />
         </div>
+
         <div className="min-w-0">
           <p className="text-xs font-bold uppercase tracking-widest text-primary">{getCategoryGroupName(category.group)}</p>
           <h1 className="truncate font-display text-3xl font-bold sm:text-4xl">{category.name}</h1>

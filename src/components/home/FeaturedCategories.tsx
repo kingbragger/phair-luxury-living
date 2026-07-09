@@ -30,9 +30,10 @@ export function FeaturedCategories() {
             style={{ animationDelay: `${i * 60}ms` }}
           >
             <div className="absolute -right-8 -top-8 h-24 w-24 rounded-full bg-gradient-primary opacity-10 transition-transform duration-500 group-hover:scale-150" />
-            <div className="grid h-14 w-14 place-items-center rounded-2xl bg-gradient-primary text-primary-foreground shadow-glow">
-              <c.icon className="h-7 w-7" />
+            <div className="grid h-16 w-16 place-items-center rounded-2xl bg-accent/40 p-2 shadow-glow">
+              <img src={c.image} alt={c.name} loading="lazy" width={512} height={512} className="h-full w-full object-contain" />
             </div>
+
             <h3 className="mt-5 font-display text-lg font-bold">{c.name}</h3>
             <p className="text-sm text-muted-foreground">{c.blurb}</p>
             <span className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-primary">

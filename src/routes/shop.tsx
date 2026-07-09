@@ -65,9 +65,10 @@ function ShopPage() {
                   params={{ slug: c.slug }}
                   className="group flex items-center gap-4 rounded-2xl border border-border bg-card p-5 shadow-soft transition-all duration-300 hover:-translate-y-1 hover:border-primary/40 hover:shadow-card"
                 >
-                  <div className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-accent text-primary transition-colors group-hover:bg-gradient-primary group-hover:text-primary-foreground">
-                    <c.icon className="h-6 w-6" />
+                  <div className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-accent/40 p-1.5">
+                    <img src={c.image} alt={c.name} loading="lazy" width={512} height={512} className="h-full w-full object-contain" />
                   </div>
+
                   <div className="min-w-0">
                     <p className="truncate font-semibold">{c.name}</p>
                     <p className="truncate text-xs text-muted-foreground">{c.blurb}</p>

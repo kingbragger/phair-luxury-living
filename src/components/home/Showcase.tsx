@@ -1,34 +1,39 @@
 import { Link } from "@tanstack/react-router";
-import { ArrowRight, Zap, Cpu, Sparkles, Gamepad2, Home, Timer } from "lucide-react";
+import { ArrowRight, Zap, Timer } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { SectionHeading } from "@/components/SectionHeading";
+import techImg from "@/assets/cat/laptops.png";
+import beautyImg from "@/assets/cat/makeup.png";
+import gamingImg from "@/assets/cat/playstation.png";
+import lifestyleImg from "@/assets/cat/smart-home.png";
 
 const collections = [
   {
     title: "Featured Technology",
     copy: "Flagship smartphones, laptops and cameras engineered for those who demand more.",
-    icon: Cpu,
+    image: techImg,
     to: "/shop",
   },
   {
     title: "Beauty Collection",
     copy: "Makeup, skincare and perfumes curated for a radiant, confident you.",
-    icon: Sparkles,
+    image: beautyImg,
     to: "/shop",
   },
   {
     title: "Gaming Collection",
     copy: "Consoles, gaming PCs, controllers and headsets for the ultimate setup.",
-    icon: Gamepad2,
+    image: gamingImg,
     to: "/shop",
   },
   {
     title: "Lifestyle Essentials",
     copy: "Smart home, kitchen and audio gadgets that make every day effortless.",
-    icon: Home,
+    image: lifestyleImg,
     to: "/shop",
   },
 ] as const;
+
 
 export function FlashDeals() {
   return (
@@ -85,7 +90,7 @@ export function CollectionBanners() {
             className="group relative flex min-h-52 flex-col justify-end overflow-hidden rounded-3xl border border-border bg-card p-7 shadow-soft transition-all duration-500 hover:-translate-y-1 hover:shadow-card"
           >
             <div className="absolute inset-0 bg-gradient-primary opacity-[0.06] transition-opacity duration-500 group-hover:opacity-[0.12]" />
-            <c.icon className="absolute right-6 top-6 h-16 w-16 text-primary/20 transition-transform duration-500 group-hover:scale-110" />
+            <img src={c.image} alt={c.title} loading="lazy" width={512} height={512} className="absolute right-4 top-4 h-24 w-24 object-contain opacity-80 transition-transform duration-500 group-hover:scale-110" />
             <div className="relative">
               <h3 className="font-display text-2xl font-bold">{c.title}</h3>
               <p className="mt-2 max-w-md text-sm text-muted-foreground">{c.copy}</p>

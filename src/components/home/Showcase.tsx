@@ -1,34 +1,39 @@
 import { Link } from "@tanstack/react-router";
-import { ArrowRight, Zap, Cpu, Sparkles, Gamepad2, Home, Timer } from "lucide-react";
+import { ArrowRight, Zap, Timer } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { SectionHeading } from "@/components/SectionHeading";
+import techImg from "@/assets/cat/laptops.png";
+import beautyImg from "@/assets/cat/makeup.png";
+import gamingImg from "@/assets/cat/playstation.png";
+import lifestyleImg from "@/assets/cat/smart-home.png";
 
 const collections = [
   {
     title: "Featured Technology",
     copy: "Flagship smartphones, laptops and cameras engineered for those who demand more.",
-    icon: Cpu,
+    image: techImg,
     to: "/shop",
   },
   {
     title: "Beauty Collection",
     copy: "Makeup, skincare and perfumes curated for a radiant, confident you.",
-    icon: Sparkles,
+    image: beautyImg,
     to: "/shop",
   },
   {
     title: "Gaming Collection",
     copy: "Consoles, gaming PCs, controllers and headsets for the ultimate setup.",
-    icon: Gamepad2,
+    image: gamingImg,
     to: "/shop",
   },
   {
     title: "Lifestyle Essentials",
     copy: "Smart home, kitchen and audio gadgets that make every day effortless.",
-    icon: Home,
+    image: lifestyleImg,
     to: "/shop",
   },
 ] as const;
+
 
 export function FlashDeals() {
   return (

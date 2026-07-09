@@ -3,6 +3,13 @@ import { ChevronRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { getLegalPage } from "@/data/legal";
 
+const LAST_UPDATED = new Date().toLocaleDateString("en-ZA", {
+  year: "numeric",
+  month: "long",
+  day: "numeric",
+});
+
+
 export const Route = createFileRoute("/legal/$slug")({
   loader: ({ params }) => {
     const page = getLegalPage(params.slug);
@@ -51,7 +58,7 @@ function LegalPageView() {
         <span className="text-xs font-bold uppercase tracking-[0.25em] text-primary">Legal &amp; Info</span>
         <h1 className="mt-3 font-display text-4xl font-bold">{page.title}</h1>
         <p className="mt-3 text-muted-foreground">{page.intro}</p>
-        <p className="mt-4 text-xs text-muted-foreground">Last updated: [DATE] · This is an editable placeholder.</p>
+        <p className="mt-4 text-xs text-muted-foreground">Last updated: {LAST_UPDATED}</p>
       </header>
 
       <article className="mt-8 space-y-8">

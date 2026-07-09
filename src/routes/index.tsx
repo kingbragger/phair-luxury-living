@@ -1,24 +1,42 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { Hero } from "@/components/home/Hero";
+import { FeaturedCategories } from "@/components/home/FeaturedCategories";
+import { ProductRail } from "@/components/home/ProductRail";
+import { FlashDeals, CollectionBanners, PremiumBrands } from "@/components/home/Showcase";
+import { Benefits } from "@/components/home/Benefits";
+import { Testimonials } from "@/components/home/Testimonials";
+import { NewsletterCTA } from "@/components/home/NewsletterCTA";
 
-// No head() here: the home route inherits title/description/og/twitter from
-// __root.tsx, and ships no og:image so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
 export const Route = createFileRoute("/")({
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
 function Index() {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
+    <>
+      <Hero />
+      <FeaturedCategories />
+      <FlashDeals />
+      <ProductRail
+        eyebrow="Trending Now"
+        title="Trending products"
+        description="The pieces our community is loving right now."
       />
-    </div>
+      <CollectionBanners />
+      <ProductRail
+        eyebrow="Just In"
+        title="New arrivals"
+        description="Fresh drops across every department, added weekly."
+      />
+      <PremiumBrands />
+      <ProductRail
+        eyebrow="Most Loved"
+        title="Best sellers"
+        description="Tried, tested and adored — the favourites."
+      />
+      <Benefits />
+      <Testimonials />
+      <NewsletterCTA />
+    </>
   );
 }

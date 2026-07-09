@@ -38,7 +38,7 @@ export const Route = createFileRoute("/category/$slug")({
 
 function CategoryPage() {
   const { category } = Route.useLoaderData();
-  const Icon = category.icon;
+
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-10">

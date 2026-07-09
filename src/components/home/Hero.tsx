@@ -23,12 +23,8 @@ export function Hero() {
 
       <div className="relative mx-auto grid max-w-7xl gap-10 px-4 pb-20 pt-16 lg:grid-cols-[1.1fr_0.9fr] lg:pb-28 lg:pt-24">
         <div className="max-w-2xl">
-          <span className="inline-flex items-center gap-2 rounded-full glass px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-primary-foreground animate-fade-up">
-            <Sparkles className="h-3.5 w-3.5 text-primary" />
-            The premium lifestyle destination
-          </span>
+          <h1 className="font-display text-5xl font-bold leading-[1.05] text-primary-foreground animate-fade-up sm:text-6xl lg:text-7xl">
 
-          <h1 className="mt-6 font-display text-5xl font-bold leading-[1.05] text-primary-foreground animate-fade-up sm:text-6xl lg:text-7xl">
             Beauty, Tech &amp; <span className="text-gradient">Lifestyle</span>, elevated.
           </h1>
 

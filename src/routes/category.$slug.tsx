@@ -2,7 +2,7 @@ import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { ChevronRight, PackageOpen, SlidersHorizontal } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
-import { categories, getCategoryGroupName } from "@/data/category-utils";
+import { categories, getCategoryGroupName } from "@/data/categories";
 
 export const Route = createFileRoute("/category/$slug")({
   loader: ({ params }) => {

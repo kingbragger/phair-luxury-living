@@ -3,6 +3,13 @@ import { ChevronRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { getLegalPage } from "@/data/legal";
 
+const LAST_UPDATED = new Date().toLocaleDateString("en-ZA", {
+  year: "numeric",
+  month: "long",
+  day: "numeric",
+});
+
+
 export const Route = createFileRoute("/legal/$slug")({
   loader: ({ params }) => {
     const page = getLegalPage(params.slug);

@@ -75,3 +75,7 @@ export const categories: Category[] = [
 export const featuredCategories = categories.filter((c) =>
   ["makeup", "perfumes", "smart-watches", "smartphones", "laptops", "playstation", "handbags", "audio"].includes(c.slug),
 );
+
+export function getCategoryGroupName(group: string): string {
+  return categoryGroups.find((g) => g.slug === group)?.name ?? group;
+}

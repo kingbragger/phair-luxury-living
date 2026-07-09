@@ -55,10 +55,10 @@ function LegalPageView() {
       </header>
 
       <article className="mt-8 space-y-8">
-        {page.sections.map((s) => (
+        {page.sections.map((s: { heading: string; body: string[] }) => (
           <section key={s.heading}>
             <h2 className="font-display text-xl font-bold">{s.heading}</h2>
-            {s.body.map((p, i) => (
+            {s.body.map((p: string, i: number) => (
               <p key={i} className="mt-3 leading-relaxed text-muted-foreground">
                 {p}
               </p>

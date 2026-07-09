@@ -68,9 +68,10 @@ export function Hero() {
                   i % 2 === 0 ? "animate-float" : "animate-float-slow"
                 } ${i === 1 ? "mt-10" : ""} ${i === 2 ? "-mt-6" : ""}`}
               >
-                <div className="grid h-12 w-12 place-items-center rounded-2xl bg-gradient-primary text-primary-foreground shadow-glow">
-                  <c.icon className="h-6 w-6" />
+                <div className="grid h-12 w-12 place-items-center rounded-2xl bg-primary-foreground/10 p-1.5 shadow-glow">
+                  <img src={c.image} alt={c.name} loading="lazy" width={512} height={512} className="h-full w-full object-contain" />
                 </div>
+
                 <p className="mt-4 font-display text-lg font-bold text-primary-foreground">{c.name}</p>
                 <p className="text-sm text-primary-foreground/60">{c.blurb}</p>
                 <span className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-primary opacity-0 transition-opacity group-hover:opacity-100">

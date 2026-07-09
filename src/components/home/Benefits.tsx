@@ -31,9 +31,10 @@ export function Benefits() {
             key={b.title}
             className="group rounded-3xl border border-border bg-card p-7 shadow-soft transition-all duration-500 hover:-translate-y-1 hover:border-primary/40 hover:shadow-card"
           >
-            <div className="grid h-12 w-12 place-items-center rounded-2xl bg-accent text-primary transition-colors duration-500 group-hover:bg-gradient-primary group-hover:text-primary-foreground">
-              <b.icon className="h-6 w-6" />
+            <div className="grid h-16 w-16 place-items-center rounded-2xl bg-accent/40 p-2 transition-transform duration-500 group-hover:scale-105">
+              <img src={b.image} alt={b.title} loading="lazy" width={512} height={512} className="h-full w-full object-contain" />
             </div>
+
             <h3 className="mt-5 font-display text-lg font-bold">{b.title}</h3>
             <p className="mt-2 text-sm text-muted-foreground">{b.copy}</p>
           </div>

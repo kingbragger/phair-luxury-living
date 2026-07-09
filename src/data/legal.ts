@@ -5,29 +5,35 @@ export interface LegalPage {
   sections: { heading: string; body: string[] }[];
 }
 
-const businessPlaceholder =
-  "PHAIR Lifestyle (Reg No. [BUSINESS REGISTRATION NUMBER], VAT No. [VAT NUMBER]), [PHYSICAL ADDRESS], [EMAIL ADDRESS], [CONTACT NUMBER].";
+export const businessEmail = "unity@kasidash.co.za";
+
+const businessDetails =
+  "PHAIR Lifestyle is a store operated by Kasidash and Buildforge (Pty) Ltd (Registration No. 2026/362826/07), an online-only retailer operating remotely in South Africa. We are not registered for VAT. All correspondence can be sent to unity@kasidash.co.za.";
 
 const genericSections = (topic: string) => [
   {
     heading: "Overview",
     body: [
       `This ${topic} explains how PHAIR Lifestyle handles the matters described below. It is written to be clear, fair and compliant with applicable South African law, including the POPIA and the Consumer Protection Act where relevant.`,
-      `This is an editable placeholder. Replace the bracketed details and tailor the wording with your legal advisor before going live. Business details: ${businessPlaceholder}`,
+      `Business details: ${businessDetails}`,
     ],
   },
   {
     heading: "Your Rights",
     body: [
       "You have the right to be treated fairly, to receive clear information, and to reach us with any questions or concerns at any time.",
-      "For any request relating to this policy, please contact our support team using the details on our Contact page.",
+      "For any request relating to this policy, please contact us using the details below and we will assist you promptly.",
     ],
   },
   {
     heading: "Contact",
-    body: [`Questions about this ${topic}? Email [EMAIL ADDRESS] or call [CONTACT NUMBER]. We aim to respond within one business day.`],
+    body: [
+      `Questions about this ${topic}? Email us at ${businessEmail} and our team will respond, typically within one business day.`,
+      "As we operate remotely as an online-only store, email is the best and fastest way to reach us.",
+    ],
   },
 ];
+
 
 export const legalPages: LegalPage[] = [
   { slug: "about", title: "About Us", intro: "The story and standards behind PHAIR Lifestyle." },

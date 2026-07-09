@@ -90,7 +90,7 @@ export function CollectionBanners() {
             className="group relative flex min-h-52 flex-col justify-end overflow-hidden rounded-3xl border border-border bg-card p-7 shadow-soft transition-all duration-500 hover:-translate-y-1 hover:shadow-card"
           >
             <div className="absolute inset-0 bg-gradient-primary opacity-[0.06] transition-opacity duration-500 group-hover:opacity-[0.12]" />
-            <c.icon className="absolute right-6 top-6 h-16 w-16 text-primary/20 transition-transform duration-500 group-hover:scale-110" />
+            <img src={c.image} alt={c.title} loading="lazy" width={512} height={512} className="absolute right-4 top-4 h-24 w-24 object-contain opacity-80 transition-transform duration-500 group-hover:scale-110" />
             <div className="relative">
               <h3 className="font-display text-2xl font-bold">{c.title}</h3>
               <p className="mt-2 max-w-md text-sm text-muted-foreground">{c.copy}</p>

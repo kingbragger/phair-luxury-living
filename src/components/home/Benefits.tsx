@@ -1,14 +1,20 @@
-import { Truck, ShieldCheck, RotateCcw, Headset, CreditCard, BadgeCheck } from "lucide-react";
 import { SectionHeading } from "@/components/SectionHeading";
+import deliveryImg from "@/assets/benefit/delivery.png";
+import secureImg from "@/assets/benefit/secure.png";
+import returnsImg from "@/assets/benefit/returns.png";
+import paymentsImg from "@/assets/benefit/payments.png";
+import authenticImg from "@/assets/benefit/authentic.png";
+import supportImg from "@/assets/benefit/support.png";
 
 const benefits = [
-  { icon: Truck, title: "Fast, tracked delivery", copy: "Reliable nationwide shipping with real-time tracking on every order." },
-  { icon: ShieldCheck, title: "Secure by design", copy: "Encrypted checkout and protected accounts keep your data safe." },
-  { icon: RotateCcw, title: "Easy returns", copy: "Changed your mind? Our returns and exchange process is effortless." },
-  { icon: CreditCard, title: "Flexible payments", copy: "Built to support Ozow, PayFast, Peach, Paystack and Stripe." },
-  { icon: BadgeCheck, title: "100% authentic", copy: "Every product is genuine and sourced from trusted suppliers." },
-  { icon: Headset, title: "Support that cares", copy: "A friendly team ready to help you, whenever you need it." },
+  { image: deliveryImg, title: "Fast, tracked delivery", copy: "Reliable nationwide shipping with real-time tracking on every order." },
+  { image: secureImg, title: "Secure by design", copy: "Encrypted checkout and protected accounts keep your data safe." },
+  { image: returnsImg, title: "Easy returns", copy: "Changed your mind? Our returns and exchange process is effortless." },
+  { image: paymentsImg, title: "Flexible payments", copy: "Built to support Ozow, PayFast, Peach, Paystack and Stripe." },
+  { image: authenticImg, title: "100% authentic", copy: "Every product is genuine and sourced from trusted suppliers." },
+  { image: supportImg, title: "Support that cares", copy: "A friendly team ready to help you, whenever you need it." },
 ];
+
 
 export function Benefits() {
   return (

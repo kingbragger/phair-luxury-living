@@ -1,4 +1,5 @@
 import hairProductsImg from "@/assets/cat/hair-products.png";
+import weavesImg from "@/assets/cat/weaves.png";
 import makeupImg from "@/assets/cat/makeup.png";
 import skincareImg from "@/assets/cat/skincare.png";
 import perfumesImg from "@/assets/cat/perfumes.png";
@@ -24,6 +25,7 @@ import smartHomeImg from "@/assets/cat/smart-home.png";
 import kitchenImg from "@/assets/cat/kitchen.png";
 import officeImg from "@/assets/cat/office.png";
 import lifestyleGadgetsImg from "@/assets/cat/lifestyle-gadgets.png";
+import personalizedGiftsImg from "@/assets/cat/personalized-gifts.png";
 
 export interface Category {
   slug: string;

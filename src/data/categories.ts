@@ -1,4 +1,5 @@
 import hairProductsImg from "@/assets/cat/hair-products.png";
+import weavesImg from "@/assets/cat/weaves.png";
 import makeupImg from "@/assets/cat/makeup.png";
 import skincareImg from "@/assets/cat/skincare.png";
 import perfumesImg from "@/assets/cat/perfumes.png";
@@ -24,6 +25,7 @@ import smartHomeImg from "@/assets/cat/smart-home.png";
 import kitchenImg from "@/assets/cat/kitchen.png";
 import officeImg from "@/assets/cat/office.png";
 import lifestyleGadgetsImg from "@/assets/cat/lifestyle-gadgets.png";
+import personalizedGiftsImg from "@/assets/cat/personalized-gifts.png";
 
 export interface Category {
   slug: string;
@@ -39,10 +41,12 @@ export const categoryGroups: { name: string; slug: string }[] = [
   { name: "Technology", slug: "technology" },
   { name: "Gaming", slug: "gaming" },
   { name: "Home & Lifestyle", slug: "lifestyle" },
+  { name: "Gifts", slug: "gifts" },
 ];
 
 export const categories: Category[] = [
   { slug: "hair-products", name: "Hair Products", group: "beauty", image: hairProductsImg, blurb: "Salon-grade care" },
+  { slug: "weaves", name: "Weaves", group: "beauty", image: weavesImg, blurb: "Luxury lengths" },
   { slug: "makeup", name: "Makeup", group: "beauty", image: makeupImg, blurb: "Colour that lasts" },
   { slug: "skincare", name: "Skincare", group: "beauty", image: skincareImg, blurb: "Glow rituals" },
   { slug: "perfumes", name: "Perfumes", group: "beauty", image: perfumesImg, blurb: "Signature scents" },
@@ -72,10 +76,12 @@ export const categories: Category[] = [
   { slug: "kitchen", name: "Kitchen Appliances", group: "lifestyle", image: kitchenImg, blurb: "Cook like a pro" },
   { slug: "office", name: "Office", group: "lifestyle", image: officeImg, blurb: "Focus essentials" },
   { slug: "lifestyle-gadgets", name: "Lifestyle Gadgets", group: "lifestyle", image: lifestyleGadgetsImg, blurb: "Everyday clever" },
+
+  { slug: "personalized-gifts", name: "Personalized Gifts", group: "gifts", image: personalizedGiftsImg, blurb: "Made for every moment" },
 ];
 
 export const featuredCategories = categories.filter((c) =>
-  ["makeup", "perfumes", "smart-watches", "smartphones", "laptops", "playstation", "handbags", "audio"].includes(c.slug),
+  ["makeup", "perfumes", "weaves", "smart-watches", "smartphones", "laptops", "playstation", "handbags", "audio", "personalized-gifts"].includes(c.slug),
 );
 
 export function getCategoryGroupName(group: string): string {

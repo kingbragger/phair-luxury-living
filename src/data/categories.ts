@@ -41,6 +41,7 @@ export const categoryGroups: { name: string; slug: string }[] = [
   { name: "Technology", slug: "technology" },
   { name: "Gaming", slug: "gaming" },
   { name: "Home & Lifestyle", slug: "lifestyle" },
+  { name: "Gifts", slug: "gifts" },
 ];
 
 export const categories: Category[] = [

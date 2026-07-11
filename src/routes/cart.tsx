@@ -6,7 +6,7 @@ import { Input } from "@/components/ui/input";
 export const Route = createFileRoute("/cart")({
   head: () => ({
     meta: [
-      { title: "Your Cart — PHAIR Lifestyle" },
+      { title: "Your Cart | PHAIR Lifestyle" },
       { name: "description", content: "Review the items in your PHAIR Lifestyle shopping cart and check out securely." },
     ],
   }),
@@ -19,14 +19,14 @@ function CartPage() {
       <h1 className="font-display text-3xl font-bold sm:text-4xl">Your cart</h1>
 
       <div className="mt-8 grid gap-6 lg:grid-cols-[1.6fr_1fr]">
-        <div className="grid min-h-80 place-items-center rounded-3xl border border-dashed border-border bg-card p-10 text-center shadow-soft">
+        <div className="grid min-h-80 place-items-center rounded-3xl border border-border bg-card p-10 text-center shadow-soft">
           <div>
             <div className="mx-auto grid h-16 w-16 place-items-center rounded-2xl bg-gradient-primary text-primary-foreground shadow-glow">
               <ShoppingBag className="h-8 w-8" />
             </div>
             <p className="mt-4 font-display text-xl font-bold">Your cart is empty</p>
             <p className="mx-auto mt-1 max-w-sm text-sm text-muted-foreground">
-              Add premium finds to your cart and they'll appear here — synced to your account automatically.
+              Add premium finds to your cart and they'll appear here, synced to your account automatically.
             </p>
             <Button asChild variant="hero" className="mt-5">
               <Link to="/shop">
@@ -41,7 +41,7 @@ function CartPage() {
           <dl className="mt-4 space-y-2.5 text-sm">
             {[
               ["Subtotal", "R0.00"],
-              ["Shipping", "—"],
+              ["Shipping", "Calculated at checkout"],
               ["VAT (15%)", "R0.00"],
             ].map(([k, v]) => (
               <div key={k} className="flex justify-between text-muted-foreground">
@@ -69,7 +69,7 @@ function CartPage() {
             Checkout
           </Button>
           <p className="mt-3 flex items-center justify-center gap-1.5 text-xs text-muted-foreground">
-            <ShieldCheck className="h-3.5 w-3.5 text-primary" /> Ozow · PayFast · Peach · Paystack · Stripe ready
+            <ShieldCheck className="h-3.5 w-3.5 text-primary" /> Ozow, PayFast, Peach, Paystack and Stripe ready
           </p>
         </aside>
       </div>

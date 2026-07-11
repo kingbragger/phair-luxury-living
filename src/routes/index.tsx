@@ -32,7 +32,7 @@ function Index() {
       <ProductRail
         eyebrow="Most Loved"
         title="Best sellers"
-        description="Tried, tested and adored — the favourites."
+        description="Tried, tested and adored favourites."
       />
       <Benefits />
       <Testimonials />

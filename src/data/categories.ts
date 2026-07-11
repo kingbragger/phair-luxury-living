@@ -45,7 +45,7 @@ export const categoryGroups: { name: string; slug: string }[] = [
 ];
 
 export const categories: Category[] = [
-  { slug: "hair-products", name: "Hair Products", group: "beauty", image: hairProductsImg, blurb: "Salon-grade care" },
+  { slug: "hair-products", name: "Hair Products", group: "beauty", image: hairProductsImg, blurb: "Salon quality care" },
   { slug: "weaves", name: "Weaves", group: "beauty", image: weavesImg, blurb: "Luxury lengths" },
   { slug: "makeup", name: "Makeup", group: "beauty", image: makeupImg, blurb: "Colour that lasts" },
   { slug: "skincare", name: "Skincare", group: "beauty", image: skincareImg, blurb: "Glow rituals" },
@@ -60,18 +60,18 @@ export const categories: Category[] = [
   { slug: "smartphones", name: "Smartphones", group: "technology", image: smartphonesImg, blurb: "Flagship power" },
   { slug: "tablets", name: "Tablets", group: "technology", image: tabletsImg, blurb: "Create anywhere" },
   { slug: "laptops", name: "Laptops", group: "technology", image: laptopsImg, blurb: "Work & play" },
-  { slug: "desktop-computers", name: "Desktop Computers", group: "technology", image: desktopComputersImg, blurb: "Full-scale performance" },
+  { slug: "desktop-computers", name: "Desktop Computers", group: "technology", image: desktopComputersImg, blurb: "Full power performance" },
   { slug: "cameras", name: "Cameras", group: "technology", image: camerasImg, blurb: "Capture more" },
   { slug: "computer-accessories", name: "Computer Accessories", group: "technology", image: computerAccessoriesImg, blurb: "Level up your setup" },
 
   { slug: "gaming-pcs", name: "Gaming PCs", group: "gaming", image: gamingPcsImg, blurb: "Built to dominate" },
-  { slug: "playstation", name: "PlayStation", group: "gaming", image: playstationImg, blurb: "Next-gen consoles" },
+  { slug: "playstation", name: "PlayStation", group: "gaming", image: playstationImg, blurb: "Latest consoles" },
   { slug: "xbox", name: "Xbox", group: "gaming", image: xboxImg, blurb: "Play everything" },
   { slug: "nintendo", name: "Nintendo", group: "gaming", image: nintendoImg, blurb: "Fun for all" },
   { slug: "gaming-accessories", name: "Gaming Accessories", group: "gaming", image: gamingAccessoriesImg, blurb: "Controllers & gear" },
   { slug: "headsets", name: "Headsets", group: "gaming", image: headsetsImg, blurb: "Immersive audio" },
 
-  { slug: "audio", name: "Audio & Speakers", group: "lifestyle", image: audioImg, blurb: "Room-filling sound" },
+  { slug: "audio", name: "Audio & Speakers", group: "lifestyle", image: audioImg, blurb: "Room filling sound" },
   { slug: "smart-home", name: "Smart Home", group: "lifestyle", image: smartHomeImg, blurb: "Connected living" },
   { slug: "kitchen", name: "Kitchen Appliances", group: "lifestyle", image: kitchenImg, blurb: "Cook like a pro" },
   { slug: "office", name: "Office", group: "lifestyle", image: officeImg, blurb: "Focus essentials" },

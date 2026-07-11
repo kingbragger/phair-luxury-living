@@ -8,13 +8,13 @@ import { categoryGroups, categories } from "@/data/categories";
 export const Route = createFileRoute("/shop")({
   head: () => ({
     meta: [
-      { title: "Shop All Departments — PHAIR Lifestyle" },
+      { title: "Shop All Departments | PHAIR Lifestyle" },
       {
         name: "description",
         content:
-          "Browse every PHAIR Lifestyle department — beauty, fashion, technology, gaming and lifestyle. Curated premium products in one place.",
+          "Browse every PHAIR Lifestyle department for beauty, fashion, technology, gaming and lifestyle. Curated premium products in one place.",
       },
-      { property: "og:title", content: "Shop All Departments — PHAIR Lifestyle" },
+      { property: "og:title", content: "Shop All Departments | PHAIR Lifestyle" },
       { property: "og:description", content: "Explore beauty, tech, gaming and lifestyle at PHAIR Lifestyle." },
     ],
   }),
@@ -51,9 +51,8 @@ function ShopPage() {
 
       {categoryGroups.map((g) => (
         <section key={g.slug} className="mt-10">
-          <div className="flex items-center gap-3">
+          <div>
             <h2 className="font-display text-2xl font-bold">{g.name}</h2>
-            <span className="h-px flex-1 bg-border" />
           </div>
           <div className="mt-5 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
             {categories

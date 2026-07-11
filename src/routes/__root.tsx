@@ -80,7 +80,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "PHAIR Lifestyle — Premium Beauty, Tech & Lifestyle Store" },
+      { title: "PHAIR Lifestyle | Premium Beauty, Tech & Lifestyle Store" },
       {
         name: "description",
         content:
@@ -88,10 +88,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       { name: "author", content: "PHAIR Lifestyle" },
       { name: "theme-color", content: "#FF6A00" },
-      { property: "og:title", content: "PHAIR Lifestyle — Premium Lifestyle Store" },
+      { property: "og:title", content: "PHAIR Lifestyle | Premium Lifestyle Store" },
       {
         property: "og:description",
-        content: "Beauty, tech, gaming and lifestyle — elevated. Discover the premium PHAIR Lifestyle store.",
+        content: "Beauty, tech, gaming and lifestyle elevated. Discover the premium PHAIR Lifestyle store.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

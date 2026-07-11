@@ -10,7 +10,7 @@ import { toast } from "sonner";
 export const Route = createFileRoute("/auth")({
   head: () => ({
     meta: [
-      { title: "Sign in or Register — PHAIR Lifestyle" },
+      { title: "Sign in or Register | PHAIR Lifestyle" },
       { name: "description", content: "Access your PHAIR Lifestyle account to shop, track orders and manage your wishlist." },
     ],
   }),

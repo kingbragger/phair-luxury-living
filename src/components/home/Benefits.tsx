@@ -22,7 +22,7 @@ export function Benefits() {
       <SectionHeading
         eyebrow="Customer Benefits"
         title="Why shoppers choose PHAIR Lifestyle"
-        description="A premium experience, end to end — from browsing to unboxing."
+        description="A premium experience, end to end from browsing to unboxing."
         align="center"
       />
       <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

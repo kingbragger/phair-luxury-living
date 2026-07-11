@@ -8,7 +8,7 @@ export interface LegalPage {
 export const businessEmail = "unity@kasidash.co.za";
 
 const businessDetails =
-  "PHAIR Lifestyle is a store operated by Kasidash and Buildforge (Pty) Ltd (Registration No. 2026/362826/07), an online-only retailer operating remotely in South Africa. We are not registered for VAT. All correspondence can be sent to unity@kasidash.co.za.";
+  "PHAIR Lifestyle is a store operated by Kasidash and Buildforge (Pty) Ltd (Registration No. 2026/362826/07), an online retailer operating remotely in South Africa. We are not registered for VAT. All correspondence can be sent to unity@kasidash.co.za.";
 
 const genericSections = (topic: string) => [
   {
@@ -37,7 +37,7 @@ const genericSections = (topic: string) => [
 
 export const legalPages: LegalPage[] = [
   { slug: "about", title: "About Us", intro: "The story and standards behind PHAIR Lifestyle." },
-  { slug: "contact", title: "Contact Us", intro: "We're here to help — reach the PHAIR Lifestyle team." },
+  { slug: "contact", title: "Contact Us", intro: "We're here to help you reach the PHAIR Lifestyle team." },
   { slug: "faq", title: "Frequently Asked Questions", intro: "Answers to the questions we hear most." },
   { slug: "careers", title: "Careers", intro: "Grow with a premium retail brand." },
   { slug: "privacy-policy", title: "Privacy Policy", intro: "How we collect, use and protect your personal information." },

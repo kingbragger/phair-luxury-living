@@ -21,8 +21,8 @@ export function Testimonials() {
             ))}
           </div>
           <p className="mt-4 text-muted-foreground">
-            We believe in real, verified feedback. Genuine customer reviews will appear here as our community grows —
-            no fake numbers, ever.
+            We believe in real, verified feedback. Genuine customer reviews will appear here as our community grows.
+            No fake numbers, ever.
           </p>
         </div>
       </div>

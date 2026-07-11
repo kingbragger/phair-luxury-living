@@ -12,14 +12,14 @@ export const Route = createFileRoute("/category/$slug")({
   },
   head: ({ loaderData }) => {
     if (!loaderData) {
-      return { meta: [{ title: "Category — PHAIR Lifestyle" }, { name: "robots", content: "noindex" }] };
+      return { meta: [{ title: "Category | PHAIR Lifestyle" }, { name: "robots", content: "noindex" }] };
     }
     const { category } = loaderData;
     return {
       meta: [
-        { title: `${category.name} — PHAIR Lifestyle` },
+        { title: `${category.name} | PHAIR Lifestyle` },
         { name: "description", content: `Shop ${category.name} at PHAIR Lifestyle. ${category.blurb}. Premium, authentic products.` },
-        { property: "og:title", content: `${category.name} — PHAIR Lifestyle` },
+        { property: "og:title", content: `${category.name} | PHAIR Lifestyle` },
         { property: "og:description", content: `Shop ${category.name} at PHAIR Lifestyle.` },
       ],
     };

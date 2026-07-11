@@ -15,7 +15,7 @@ import { Button } from "@/components/ui/button";
 export const Route = createFileRoute("/account")({
   head: () => ({
     meta: [
-      { title: "My Account — PHAIR Lifestyle" },
+      { title: "My Account | PHAIR Lifestyle" },
       { name: "description", content: "Manage your PHAIR Lifestyle profile, orders, wishlist, addresses and settings." },
     ],
   }),

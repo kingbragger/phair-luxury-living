@@ -16,7 +16,7 @@ export function NewsletterCTA() {
             Join the PHAIR inner circle
           </h2>
           <p className="mt-3 text-primary-foreground/85">
-            Be first to know about new arrivals, exclusive drops and flash deals. No spam — just the good stuff.
+            Be first to know about new arrivals, exclusive drops and flash deals. No spam, just the good stuff.
           </p>
           <form
             className="mx-auto mt-7 flex max-w-md flex-col gap-2 sm:flex-row"

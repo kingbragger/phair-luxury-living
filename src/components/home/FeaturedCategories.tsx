@@ -10,7 +10,7 @@ export function FeaturedCategories() {
         <SectionHeading
           eyebrow="Featured Categories"
           title="Shop the departments everyone loves"
-          description="From glow-up beauty to flagship tech — jump straight into our most-loved collections."
+          description="From glow up beauty to flagship tech, jump straight into our most loved collections."
         />
         <Link
           to="/shop"

@@ -114,7 +114,7 @@ export function PremiumBrands() {
         <SectionHeading
           eyebrow="Premium Brands"
           title="In good company"
-          description="We partner with world-class brands. Featured partners will appear here as our catalogue grows."
+          description="We partner with premium global brands. Featured partners will appear here as our catalogue grows."
           align="center"
         />
         <div className="mt-10 grid grid-cols-3 gap-3 sm:grid-cols-4 lg:grid-cols-6">

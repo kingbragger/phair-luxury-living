@@ -48,7 +48,7 @@ export function Footer() {
           <div className="col-span-2 lg:col-span-2">
             <Logo />
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted-foreground">
-              PHAIR Lifestyle is your premium destination for beauty, fashion, technology, gaming and lifestyle —
+              PHAIR Lifestyle is your premium destination for beauty, fashion, technology, gaming and lifestyle,
               curated for people who love the finer things.
             </p>
             <form
@@ -132,7 +132,7 @@ export function Footer() {
       <div className="border-t border-border">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 py-6 text-xs text-muted-foreground sm:flex-row">
           <p>© {new Date().getFullYear()} PHAIR Lifestyle, a store by Kasidash and Buildforge (Pty) Ltd. All rights reserved.</p>
-          <p>Reg No. 2026/362826/07 · unity@kasidash.co.za · POPIA &amp; CPA compliant</p>
+          <p>Reg No. 2026/362826/07. Email unity@kasidash.co.za. POPIA &amp; CPA compliant.</p>
 
         </div>
       </div>

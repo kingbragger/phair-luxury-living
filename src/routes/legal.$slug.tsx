@@ -18,14 +18,14 @@ export const Route = createFileRoute("/legal/$slug")({
   },
   head: ({ loaderData }) => {
     if (!loaderData) {
-      return { meta: [{ title: "Page — PHAIR Lifestyle" }, { name: "robots", content: "noindex" }] };
+      return { meta: [{ title: "Page | PHAIR Lifestyle" }, { name: "robots", content: "noindex" }] };
     }
     const { page } = loaderData;
     return {
       meta: [
-        { title: `${page.title} — PHAIR Lifestyle` },
+        { title: `${page.title} | PHAIR Lifestyle` },
         { name: "description", content: page.intro },
-        { property: "og:title", content: `${page.title} — PHAIR Lifestyle` },
+        { property: "og:title", content: `${page.title} | PHAIR Lifestyle` },
         { property: "og:description", content: page.intro },
       ],
     };

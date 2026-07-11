@@ -29,7 +29,7 @@ export function Hero() {
 
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-foreground/75 animate-fade-up">
             Discover a curated world of makeup, skincare, perfumes, jewellery, smartphones, laptops, consoles and
-            home essentials — all in one beautifully crafted store built for people who love the very best.
+            home essentials, all in one beautifully crafted store built for people who love the very best.
           </p>
 
           <div className="mt-9 flex flex-wrap items-center gap-3 animate-fade-up">

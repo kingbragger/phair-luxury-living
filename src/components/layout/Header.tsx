@@ -1,9 +1,11 @@
 import { useState } from "react";
 import { Link } from "@tanstack/react-router";
-import { Search, ShoppingBag, Heart, User, Menu, ChevronRight } from "lucide-react";
+import { Search, ShoppingBag, Heart, User, Menu, ChevronRight, Shield, LogOut } from "lucide-react";
 import { Logo } from "@/components/Logo";
 import { Button } from "@/components/ui/button";
 import { categoryGroups, categories } from "@/data/categories";
+import { useAuth } from "@/hooks/use-auth";
+import { supabase } from "@/integrations/supabase/client";
 import {
   Sheet,
   SheetContent,
@@ -11,6 +13,13 @@ import {
   SheetHeader,
   SheetTitle,
 } from "@/components/ui/sheet";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuSeparator,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
 
 const promoMessages = [
   "Free express delivery on orders over R1000",
@@ -20,6 +29,13 @@ const promoMessages = [
 
 export function Header() {
   const [open, setOpen] = useState(false);
+  const { user, isAdmin } = useAuth();
+
+  async function signOut() {
+    await supabase.auth.signOut();
+    window.location.href = "/";
+  }
+
 
   return (
     <header className="sticky top-0 z-50 w-full">
@@ -106,11 +122,37 @@ export function Header() {
                 <Heart className="h-5 w-5" />
               </Link>
             </Button>
-            <Button asChild variant="ghost" size="icon" aria-label="Account">
-              <Link to="/auth">
-                <User className="h-5 w-5" />
-              </Link>
-            </Button>
+            {user ? (
+              <DropdownMenu>
+                <DropdownMenuTrigger asChild>
+                  <Button variant="ghost" size="icon" aria-label="Account">
+                    <User className="h-5 w-5" />
+                  </Button>
+                </DropdownMenuTrigger>
+                <DropdownMenuContent align="end" className="w-52">
+                  <DropdownMenuItem asChild>
+                    <Link to="/account">My account</Link>
+                  </DropdownMenuItem>
+                  {isAdmin && (
+                    <DropdownMenuItem asChild>
+                      <Link to="/admin">
+                        <Shield className="mr-2 h-4 w-4" /> Admin dashboard
+                      </Link>
+                    </DropdownMenuItem>
+                  )}
+                  <DropdownMenuSeparator />
+                  <DropdownMenuItem onClick={signOut}>
+                    <LogOut className="mr-2 h-4 w-4" /> Sign out
+                  </DropdownMenuItem>
+                </DropdownMenuContent>
+              </DropdownMenu>
+            ) : (
+              <Button asChild variant="ghost" size="icon" aria-label="Sign in">
+                <Link to="/auth">
+                  <User className="h-5 w-5" />
+                </Link>
+              </Button>
+            )}
             <Button asChild variant="ghost" size="icon" aria-label="Shopping cart" className="relative">
               <Link to="/cart">
                 <ShoppingBag className="h-5 w-5" />

@@ -77,7 +77,7 @@ function AdminLayout() {
             return (
               <Link
                 key={t.to}
-                to={t.to}
+                to={t.to as "/admin"}
                 className={`flex items-center gap-3 rounded-xl px-4 py-2.5 text-sm font-medium transition-colors ${
                   active
                     ? "bg-gradient-primary text-primary-foreground shadow-soft"

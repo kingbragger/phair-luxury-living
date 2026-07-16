@@ -29,6 +29,13 @@ const promoMessages = [
 
 export function Header() {
   const [open, setOpen] = useState(false);
+  const { user, isAdmin } = useAuth();
+
+  async function signOut() {
+    await supabase.auth.signOut();
+    window.location.href = "/";
+  }
+
 
   return (
     <header className="sticky top-0 z-50 w-full">
